@@ -1,0 +1,177 @@
+# ==========================================
+# PYTHON
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ==========================================
+# ENTORNOS VIRTUALES
+# ==========================================
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# ==========================================
+# IDEs
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# ==========================================
+# ARCHIVOS DE CONFIGURACIÓN SENSIBLES
+# ==========================================
+.env
+.env.local
+.env.production
+*.secret
+config/secrets.json
+
+# ==========================================
+# MODELOS DE MACHINE LEARNING (Grandes)
+# ==========================================
+models/
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+*.onnx
+*.tflite
+
+# ==========================================
+# DATOS (Grandes o Sensibles)
+# ==========================================
+data/raw/*.csv
+data/processed/*.csv
+*.xlsx
+*.parquet
+*.feather
+
+# Mantener solo ejemplos pequeños si es necesario
+!data/raw/example_*.csv
+
+# ==========================================
+# ARCHIVOS DE SALIDA DEL SISTEMA
+# ==========================================
+gate_assignment_result.json
+live_assignment_result.json
+what_if_report_*.csv
+*_assignment_result.json
+
+# ==========================================
+# BIOMETRÍA (Datos Sensibles - GDPR)
+# ==========================================
+photos/
+registro/
+live/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.bmp
+*.tiff
+
+# Mantener solo placeholders si es necesario
+!photos/.gitkeep
+!photos/README.md
+
+# ==========================================
+# STREAMLIT
+# ==========================================
+.streamlit/
+*.streamlit
+
+# ==========================================
+# LOGS
+# ==========================================
+logs/
+*.log
+logs/*.log
+
+# ==========================================
+# TESTING & COVERAGE
+# ==========================================
+.pytest_cache/
+.coverage
+htmlcov/
+.coverage.*
+coverage.xml
+*.cover
+.hypothesis/
+
+# ==========================================
+# JUPYTER NOTEBOOKS
+# ==========================================
+.ipynb_checkpoints
+*.ipynb
+
+# ==========================================
+# SISTEMA OPERATIVO
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# DOCUMENTACIÓN GENERADA
+# ==========================================
+docs/_build/
+site/
+*.pdf
+*.docx
+
+# ==========================================
+# DOCKER
+# ==========================================
+.dockerignore
+
+# ==========================================
+# ARCHIVOS TEMPORALES
+# ==========================================
+*.tmp
+*.temp
+tmp/
+temp/
+.cache/
+
+# ==========================================
+# ARCHIVOS DE BACKUP
+# ==========================================
+*.bak
+*.backup
+*.old
+*~

@@ -1,0 +1,29 @@
+{
+  "airport": "DFW",
+  "description": "Dallas/Fort Worth International Airport - Gate Configuration",
+  "gates": {
+    "A1": {"size": "large", "terminal": "A", "preferred_airlines": ["American Airlines", "British Airways","PSA Airlines", "Envoy Air", "SkyWest Airlines"]},
+    "A2": {"size": "large", "terminal": "A", "preferred_airlines": ["American Airlines", "British Airways","PSA Airlines", "Envoy Air", "SkyWest Airlines"]},
+    "A3": {"size": "medium", "terminal": "A", "preferred_airlines": ["American Airlines","PSA Airlines", "Envoy Air", "SkyWest Airlines"]},
+    "A4": {"size": "medium", "terminal": "A", "preferred_airlines": ["American Airlines","PSA Airlines", "Envoy Air", "SkyWest Airlines"]},
+    "A5": {"size": "medium", "terminal": "A", "preferred_airlines": ["American Airlines","PSA Airlines", "Envoy Air", "SkyWest Airlines"]},
+    "A6": {"size": "small", "terminal": "A", "preferred_airlines": ["American Airlines","PSA Airlines", "Envoy Air", "SkyWest Airlines"]},
+    "A7":  {"size": "medium", "terminal": "A", "preferred_airlines": ["American Airlines", "PSA Airlines", "Envoy Air", "SkyWest Airlines"]},
+    "A8":  {"size": "medium", "terminal": "A", "preferred_airlines": ["American Airlines", "PSA Airlines", "Envoy Air", "SkyWest Airlines"]},
+    "A9":  {"size": "small",  "terminal": "A", "preferred_airlines": ["American Airlines", "PSA Airlines", "Envoy Air", "SkyWest Airlines"]},
+    "A10": {"size": "small",  "terminal": "A", "preferred_airlines": ["American Airlines", "PSA Airlines", "Envoy Air", "SkyWest Airlines"]},
+    "B1": {"size": "large", "terminal": "B", "preferred_airlines": ["United Airlines", "Delta Air Lines"]},
+    "B2": {"size": "medium", "terminal": "B", "preferred_airlines": ["United Airlines", "Delta Air Lines"]},
+    "B3": {"size": "medium", "terminal": "B", "preferred_airlines": ["United Airlines", "Delta Air Lines"]},
+    "B4": {"size": "medium", "terminal": "B", "preferred_airlines": ["United Airlines", "Delta Air Lines"]},
+    "B5": {"size": "small", "terminal": "B", "preferred_airlines": ["United Airlines", "Delta Air Lines"]},
+    "C1": {"size": "medium", "terminal": "C", "preferred_airlines": ["Southwest Airlines", "JetBlue Airways"]},
+    "C2": {"size": "medium", "terminal": "C", "preferred_airlines": ["Southwest Airlines", "JetBlue Airways"]},
+    "C3": {"size": "medium", "terminal": "C", "preferred_airlines": ["Southwest Airlines", "JetBlue Airways"]},
+    "C4": {"size": "small", "terminal": "C", "preferred_airlines": ["Southwest Airlines", "JetBlue Airways"]},
+
+    "REMOTE_1": {"size": "large", "terminal": "REMOTE", "preferred_airlines": []},
+    "REMOTE_2": {"size": "large", "terminal": "REMOTE", "preferred_airlines": []},
+    "REMOTE_3": {"size": "large", "terminal": "REMOTE", "preferred_airlines": []}
+  }
+}
